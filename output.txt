@@ -1,0 +1,538 @@
+Hit:1 https://packages.microsoft.com/repos/code stable InRelease
+Hit:2 http://za.archive.ubuntu.com/ubuntu focal InRelease
+Hit:3 http://za.archive.ubuntu.com/ubuntu focal-updates InRelease
+Hit:4 http://za.archive.ubuntu.com/ubuntu focal-backports InRelease
+Hit:5 https://dl.google.com/linux/chrome/deb stable InRelease
+Hit:6 http://security.ubuntu.com/ubuntu focal-security InRelease
+Hit:7 http://ppa.launchpad.net/gift/stable/ubuntu focal InRelease
+Reading package lists...
+Hit:1 http://za.archive.ubuntu.com/ubuntu focal InRelease
+Hit:2 http://za.archive.ubuntu.com/ubuntu focal-updates InRelease
+Hit:3 https://packages.microsoft.com/repos/code stable InRelease
+Hit:4 http://za.archive.ubuntu.com/ubuntu focal-backports InRelease
+Hit:5 http://ppa.launchpad.net/gift/stable/ubuntu focal InRelease
+Hit:6 http://security.ubuntu.com/ubuntu focal-security InRelease
+Hit:7 https://dl.google.com/linux/chrome/deb stable InRelease
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+autoconf is already the newest version (2.69-11.1).
+automake is already the newest version (1:1.16.1-4ubuntu6).
+flex is already the newest version (2.6.4-6.2).
+libre2-dev is already the newest version (20200101+dfsg-1build1).
+libtool is already the newest version (2.4.6-14).
+pkg-config is already the newest version (0.29.1-0ubuntu4).
+python3 is already the newest version (3.8.2-0ubuntu2).
+zip is already the newest version (3.0-11build1).
+python2 is already the newest version (2.7.17-2ubuntu4).
+yara is already the newest version (3.9.0-1).
+build-essential is already the newest version (12.8ubuntu1.1).
+git is already the newest version (1:2.25.1-1ubuntu3.14).
+libexpat1-dev is already the newest version (2.2.9-1ubuntu0.8).
+libncurses-dev is already the newest version (6.2-0ubuntu2.1).
+libpcap-dev is already the newest version (1.9.1-3ubuntu1.20.04.1).
+libpcre3-dev is already the newest version (2:8.39-12ubuntu0.1).
+libsqlite3-dev is already the newest version (3.31.1-4ubuntu0.7).
+libssl-dev is already the newest version (1.1.1f-1ubuntu2.24).
+libxml2-utils is already the newest version (2.9.10+dfsg-5ubuntu0.20.04.10).
+unzip is already the newest version (6.0-25ubuntu1.2).
+uuid-dev is already the newest version (2.34-0.1ubuntu9.6).
+zlib1g-dev is already the newest version (1:1.2.11.dfsg-2ubuntu1.5).
+python3-pip is already the newest version (20.0.2-5ubuntu1.11).
+libewf-dev is already the newest version (20140812-1ppa1~focal).
+plaso-tools is already the newest version (20220724-1ppa1~focal).
+0 upgraded, 0 newly installed, 0 to remove and 370 not upgraded.
+Archive:  volatility_2.6_lin64_standalone.zip
+  inflating: volatility_2.6_lin64_standalone/volatility_2.6_lin64_standalone  
+Processing /opt/volatility3
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+Requirement already satisfied: evtxtract in /usr/local/lib/python3.8/dist-packages (0.2.3)
+Requirement already satisfied: pytest in /usr/local/lib/python3.8/dist-packages (from evtxtract) (8.3.5)
+Requirement already satisfied: six in /usr/lib/python3/dist-packages (from evtxtract) (1.14.0)
+Requirement already satisfied: lxml in /usr/local/lib/python3.8/dist-packages (from evtxtract) (6.0.1)
+Requirement already satisfied: python-evtx>=0.5.2 in /usr/local/lib/python3.8/dist-packages (from evtxtract) (0.7.4)
+Requirement already satisfied: iniconfig in /usr/local/lib/python3.8/dist-packages (from pytest->evtxtract) (2.1.0)
+Requirement already satisfied: exceptiongroup>=1.0.0rc8; python_version < "3.11" in /usr/local/lib/python3.8/dist-packages (from pytest->evtxtract) (1.3.0)
+Requirement already satisfied: packaging in /usr/local/lib/python3.8/dist-packages (from pytest->evtxtract) (25.0)
+Requirement already satisfied: pluggy<2,>=1.5 in /usr/local/lib/python3.8/dist-packages (from pytest->evtxtract) (1.5.0)
+Requirement already satisfied: tomli>=1; python_version < "3.11" in /usr/local/lib/python3.8/dist-packages (from pytest->evtxtract) (2.2.1)
+Requirement already satisfied: zipp==1.0.0 in /usr/local/lib/python3.8/dist-packages (from python-evtx>=0.5.2->evtxtract) (1.0.0)
+Requirement already satisfied: pyparsing==2.4.7 in /usr/lib/python3/dist-packages (from python-evtx>=0.5.2->evtxtract) (2.4.7)
+Requirement already satisfied: more-itertools==5.0.0 in /usr/local/lib/python3.8/dist-packages (from python-evtx>=0.5.2->evtxtract) (5.0.0)
+Requirement already satisfied: hexdump==3.3 in /usr/local/lib/python3.8/dist-packages (from python-evtx>=0.5.2->evtxtract) (3.3)
+Requirement already satisfied: configparser==4.0.2 in /usr/local/lib/python3.8/dist-packages (from python-evtx>=0.5.2->evtxtract) (4.0.2)
+Requirement already satisfied: typing-extensions>=4.6.0; python_version < "3.13" in /usr/local/lib/python3.8/dist-packages (from exceptiongroup>=1.0.0rc8; python_version < "3.11"->pytest->evtxtract) (4.13.2)
+
+The bootstrap.sh is complete. Be sure to run ./configure.
+
+configure: at start CPPFLAGS are 
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a thread-safe mkdir -p... /usr/bin/mkdir -p
+checking for gawk... no
+checking for mawk... mawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking whether to enable maintainer-specific portions of Makefiles... no
+checking for ranlib... ranlib
+checking for prefix by checking for bulk_extractor... no
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether we are using the GNU C compiler... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to accept ISO C89... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking for g++... g++
+checking whether we are using the GNU C++ compiler... yes
+checking whether g++ accepts -g... yes
+checking dependency style of g++... gcc3
+checking for flex... flex
+checking lex output file root... lex.yy
+checking lex library... -lfl
+checking whether yytext is a pointer... yes
+checking whether g++ supports C++17 features with -std=gnu++17... yes
+checking how to run the C++ preprocessor... g++ -std=gnu++17 -E
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for ANSI C header files... yes
+checking for sys/types.h... yes
+checking for sys/stat.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for memory.h... yes
+checking for strings.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for unistd.h... yes
+checking string usability... yes
+checking string presence... yes
+checking for string... yes
+configure: C++ Warnings to test: -Wall -MD -Wpointer-arith -Wshadow -Wwrite-strings -Wcast-align -Wredundant-decls -Wdisabled-optimization -Wfloat-equal -Wmultichar -Wmissing-noreturn -Woverloaded-virtual -Wsign-promo  -Weffc++
+checking whether g++ understands -Wall... yes
+checking whether g++ understands -MD... yes
+checking whether g++ understands -Wpointer-arith... yes
+checking whether g++ understands -Wshadow... yes
+checking whether g++ understands -Wwrite-strings... yes
+checking whether g++ understands -Wcast-align... yes
+checking whether g++ understands -Wredundant-decls... yes
+checking whether g++ understands -Wdisabled-optimization... yes
+checking whether g++ understands -Wfloat-equal... yes
+checking whether g++ understands -Wmultichar... yes
+checking whether g++ understands -Wmissing-noreturn... yes
+checking whether g++ understands -Woverloaded-virtual... yes
+checking whether g++ understands -Wsign-promo... yes
+checking whether g++ understands -Weffc++... yes
+configure: dfxml_cpp/src/dfxml_configure.m4 start
+checking how to run the C preprocessor... gcc -E
+checking expat.h usability... yes
+checking expat.h presence... yes
+checking for expat.h... yes
+checking sys/resource.h usability... yes
+checking sys/resource.h presence... yes
+checking for sys/resource.h... yes
+checking sys/utsname.h usability... yes
+checking sys/utsname.h presence... yes
+checking for sys/utsname.h... yes
+checking for unistd.h... (cached) yes
+checking winsock2.h usability... no
+checking winsock2.h presence... no
+checking for winsock2.h... no
+checking boost/version.hpp usability... no
+checking boost/version.hpp presence... no
+checking for boost/version.hpp... no
+checking pwd.h usability... yes
+checking pwd.h presence... yes
+checking for pwd.h... yes
+checking uuid/uuid.h usability... yes
+checking uuid/uuid.h presence... yes
+checking for uuid/uuid.h... yes
+checking for gmtime_r... yes
+checking for getuid... yes
+checking for gethostname... yes
+checking for getpwuid... yes
+checking for getrusage... yes
+checking for vasprintf... yes
+configure: dfxml_cpp/src/dfxml_configure.m4 checked initial headers and funcs
+checking for expat.h... (cached) yes
+checking for XML_ParserCreate in -lexpat... yes
+checking for git... yes
+configure: git commit 85471cf-674-g659c1e0
+configure: have_cpuid: yes
+configure: dfxml_cpp/src/dfxml_configure.m4 mingw check1
+configure: dfxml_cpp/src/dfxml_configure.m4 crypto check
+checking CommonCrypto/CommonDigest.h usability... no
+checking CommonCrypto/CommonDigest.h presence... no
+checking for CommonCrypto/CommonDigest.h... no
+checking gcrypt.h usability... no
+checking gcrypt.h presence... no
+checking for gcrypt.h... no
+checking for gpg_strerror in -lgpg-error... no
+checking for gcry_md_open in -lgcrypt... no
+checking openssl/aes.h usability... yes
+checking openssl/aes.h presence... yes
+checking for openssl/aes.h... yes
+checking openssl/bio.h usability... yes
+checking openssl/bio.h presence... yes
+checking for openssl/bio.h... yes
+checking openssl/evp.h usability... yes
+checking openssl/evp.h presence... yes
+checking for openssl/evp.h... yes
+checking openssl/hmac.h usability... yes
+checking openssl/hmac.h presence... yes
+checking for openssl/hmac.h... yes
+checking openssl/md5.h usability... yes
+checking openssl/md5.h presence... yes
+checking for openssl/md5.h... yes
+checking openssl/pem.h usability... yes
+checking openssl/pem.h presence... yes
+checking for openssl/pem.h... yes
+checking openssl/rand.h usability... yes
+checking openssl/rand.h presence... yes
+checking for openssl/rand.h... yes
+checking openssl/rsa.h usability... yes
+checking openssl/rsa.h presence... yes
+checking for openssl/rsa.h... yes
+checking openssl/sha.h usability... yes
+checking openssl/sha.h presence... yes
+checking for openssl/sha.h... yes
+checking for openssl/pem.h... (cached) yes
+checking openssl/x509.h usability... yes
+checking openssl/x509.h presence... yes
+checking for openssl/x509.h... yes
+checking for EVP_get_digestbyname in -lcrypto... yes
+checking for SSL_library_init in -lssl... no
+checking for gcry_md_open... no
+checking for CC_MD2_Init... no
+checking for EVP_get_digestbyname... yes
+configure: dfxml_cpp/src/dfxml_configure.m4 end
+configure: adding -O3 to CFLAGS and CXXFLAGS
+configure: be20_api/be20_configure.m4 start
+checking whether byte ordering is bigendian... no
+checking dlfcn.h usability... yes
+checking dlfcn.h presence... yes
+checking for dlfcn.h... yes
+checking fcntl.h usability... yes
+checking fcntl.h presence... yes
+checking for fcntl.h... yes
+checking limits.h usability... yes
+checking limits.h presence... yes
+checking for limits.h... yes
+checking limits/limits.h usability... no
+checking limits/limits.h presence... no
+checking for limits/limits.h... no
+checking linux/if_ether.h usability... yes
+checking linux/if_ether.h presence... yes
+checking for linux/if_ether.h... yes
+checking net/ethernet.h usability... yes
+checking net/ethernet.h presence... yes
+checking for net/ethernet.h... yes
+checking netinet/if_ether.h usability... yes
+checking netinet/if_ether.h presence... yes
+checking for netinet/if_ether.h... yes
+checking netinet/in.h usability... yes
+checking netinet/in.h presence... yes
+checking for netinet/in.h... yes
+checking pcap.h usability... yes
+checking pcap.h presence... yes
+checking for pcap.h... yes
+checking pcap/pcap.h usability... yes
+checking pcap/pcap.h presence... yes
+checking for pcap/pcap.h... yes
+checking sqlite3.h usability... yes
+checking sqlite3.h presence... yes
+checking for sqlite3.h... yes
+checking sys/cdefs.h usability... yes
+checking sys/cdefs.h presence... yes
+checking for sys/cdefs.h... yes
+checking sys/mman.h usability... yes
+checking sys/mman.h presence... yes
+checking for sys/mman.h... yes
+checking for sys/stat.h... (cached) yes
+checking sys/time.h usability... yes
+checking sys/time.h presence... yes
+checking for sys/time.h... yes
+checking for sys/types.h... (cached) yes
+checking sys/vmmeter.h usability... no
+checking sys/vmmeter.h presence... no
+checking for sys/vmmeter.h... no
+checking for unistd.h... (cached) yes
+checking windows.h usability... no
+checking windows.h presence... no
+checking for windows.h... no
+checking for windows.h... (cached) no
+checking windowsx.h usability... no
+checking windowsx.h presence... no
+checking for windowsx.h... no
+checking for winsock2.h... (cached) no
+checking wpcap/pcap.h usability... no
+checking wpcap/pcap.h presence... no
+checking for wpcap/pcap.h... no
+checking mach/mach.h usability... no
+checking mach/mach.h presence... no
+checking for mach/mach.h... no
+checking mach-o/dyld.h usability... no
+checking mach-o/dyld.h presence... no
+checking for mach-o/dyld.h... no
+checking for gmtime_r... (cached) yes
+checking for ishexnumber... no
+checking for isxdigit... yes
+checking for localtime_r... yes
+checking for unistd.h... no
+checking for mmap... yes
+checking for err... yes
+checking for errx... yes
+checking for warn... yes
+checking for warnx... yes
+checking for pread64... yes
+checking for pread... yes
+checking for strptime... yes
+checking for _lseeki64... no
+checking for task_info... no
+checking for utimes... yes
+checking for host_statistics64... no
+checking for sqlite3_libversion in -lsqlite3... yes
+checking for sqlite3_create_function_v2... yes
+checking for sysctlbyname... no
+configure: be20_configure: CPPFLAGS are now  -DUTC_OFFSET=+0000
+checking re2/re2.h usability... yes
+checking re2/re2.h presence... yes
+checking for re2/re2.h... yes
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for RE2... yes
+configure: re2 detected
+checking pcre.h usability... yes
+checking pcre.h presence... yes
+checking for pcre.h... yes
+checking for PCRE... yes
+configure: pcre detected
+configure: be20_api/be20_configure.m4 end
+configure: Compiling under .
+configure: checking /usr/local/include
+configure:  *** ADDING /usr/local/include to CPPFLAGS *** 
+configure:  *** ADDING /usr/local/lib to LDFLAGS *** 
+configure: checking /opt/local/include
+configure: checking /sw/include
+configure: checking /usr/local/ssl/include
+configure:  CPPFLAGS =  -DUTC_OFFSET=+0000 -I/usr/local/include 
+configure:  LDFLAGS =  -L/usr/local/lib 
+configure: flex supports -R
+checking for int64_t... yes
+checking for special C compiler options needed for large files... no
+checking for _FILE_OFFSET_BITS value needed for large files... no
+checking POSIX termios... yes
+checking for dlfcn.h... (cached) yes
+checking for fcntl.h... (cached) yes
+checking for inttypes.h... (cached) yes
+checking libgen.h usability... yes
+checking libgen.h presence... yes
+checking for libgen.h... yes
+checking for limits.h... (cached) yes
+checking mmap.h usability... no
+checking mmap.h presence... no
+checking for mmap.h... no
+checking for pwd.h... (cached) yes
+checking signal.h usability... yes
+checking signal.h presence... yes
+checking for signal.h... yes
+checking for stdint.h... (cached) yes
+checking for sys/cdefs.h... (cached) yes
+checking curses.h usability... yes
+checking curses.h presence... yes
+checking for curses.h... yes
+checking sys/disk.h usability... no
+checking sys/disk.h presence... no
+checking for sys/disk.h... no
+checking sys/fcntl.h usability... yes
+checking sys/fcntl.h presence... yes
+checking for sys/fcntl.h... yes
+checking sys/ioctl.h usability... yes
+checking sys/ioctl.h presence... yes
+checking for sys/ioctl.h... yes
+checking for sys/mman.h... (cached) yes
+checking sys/mmap.h usability... no
+checking sys/mmap.h presence... no
+checking for sys/mmap.h... no
+checking sys/mount.h usability... yes
+checking sys/mount.h presence... yes
+checking for sys/mount.h... yes
+checking sys/param.h usability... yes
+checking sys/param.h presence... yes
+checking for sys/param.h... yes
+checking sys/socket.h usability... yes
+checking sys/socket.h presence... yes
+checking for sys/socket.h... yes
+checking for sys/stat.h... (cached) yes
+checking for sys/types.h... (cached) yes
+checking for sys/time.h... (cached) yes
+checking for sys/resource.h... (cached) yes
+checking sys/sysctl.h usability... yes
+checking sys/sysctl.h presence... yes
+checking for sys/sysctl.h... yes
+checking for sys/vmmeter.h... (cached) no
+checking term.h usability... yes
+checking term.h presence... yes
+checking for term.h... yes
+checking time.h usability... yes
+checking time.h presence... yes
+checking for time.h... yes
+checking for unistd.h... (cached) yes
+checking for windows.h... (cached) no
+checking CoreServices/CoreServices.h usability... no
+checking CoreServices/CoreServices.h presence... no
+checking for CoreServices/CoreServices.h... no
+checking for mach-o/dyld.h... (cached) no
+checking for getuid... (cached) yes
+checking for getpwuid... (cached) yes
+checking for gethostname... (cached) yes
+checking for getrusage... (cached) yes
+checking for gmtime_r... (cached) yes
+checking for getprogname... no
+checking for isxdigit... (cached) yes
+checking for ishexnumber... (cached) no
+checking for le64toh... no
+checking for localtime_r... (cached) yes
+checking for _lseeki64... (cached) no
+checking for inet_ntop... yes
+checking for ioctl... yes
+checking for isatty... yes
+checking for pread64... (cached) yes
+checking for pread... (cached) yes
+checking for printf... yes
+checking for mmap... (cached) yes
+checking for munmap... yes
+checking for MD5... yes
+checking for mkstemp... yes
+checking for mktemp... yes
+checking for sleep... yes
+checking for SleepEx... no
+checking for strptime... (cached) yes
+checking for usleep... yes
+checking for vasprintf... (cached) yes
+checking for _NSGetExecutablePath... no
+checking for CreateProcess... no
+checking for LoadLibrary... no
+checking for IncrementAtomic... no
+checking for InterlockedIncrement... no
+checking for tgetstr in -ltermcap... yes
+checking for dlopen in -ldl... yes
+checking for dlopen... yes
+checking for dlopen_preflight... no
+checking arpa/inet.h usability... yes
+checking arpa/inet.h presence... yes
+checking for arpa/inet.h... yes
+checking for netinet/in.h... (cached) yes
+checking wsipx.h usability... no
+checking wsipx.h presence... no
+checking for wsipx.h... no
+checking for netinet/ip.h... yes
+checking for struct winsize.ws_col... yes
+checking for struct sockaddr_in.sin_len... no
+checking for uncompress in -lz... yes
+checking for expat.h... (cached) yes
+checking for XML_ParserCreate in -lexpat... (cached) yes
+checking for main in -lstdc++... yes
+configure: libewf is yes
+checking libewf.h usability... yes
+checking libewf.h presence... yes
+checking for libewf.h... yes
+checking for libewf_get_version in -lewf... yes
+checking for libewf_handle_get_utf8_header_value_notes... no
+checking for libewf_error_backtrace_fprint... yes
+checking for libewf_handle_close... yes
+checking for libewf_handle_free... yes
+checking for libewf_handle_read_buffer_at_offset... no
+checking for libewf_handle_read_random... yes
+configure: libewf is now yes
+configure: CFLAGS are now -O2 -O3 -fPIC -g 
+configure: CPPFLAGS are now -DUTC_OFFSET=+0000 -I/usr/local/include 
+configure: CXXFLAGS are now -MD -O2 -O3 -Wall -Wcast-align -Wdisabled-optimization -Weffc++ -Wfloat-equal -Wmissing-noreturn -Wmultichar -Woverloaded-virtual -Wpointer-arith -Wredundant-decls -Wshadow -Wsign-promo -Wwrite-strings -fPIC -g 
+configure: *************************************
+configure: *************************************
+configure:   PACKAGE_NAME:     BULK_EXTRACTOR
+configure:   PACKAGE_VERSION:  2.1.1
+configure:   CC:               gcc
+configure:   CXX:              g++ -std=gnu++17 
+configure:   CPPFLAGS:         -DUTC_OFFSET=+0000 -I/usr/local/include 
+configure:   CFLAGS:           -O2 -O3 -fPIC -g 
+configure:   CXXFLAGS:         -MD -O2 -O3 -Wall -Wcast-align -Wdisabled-optimization -Weffc++ -Wfloat-equal -Wmissing-noreturn -Wmultichar -Woverloaded-virtual -Wpointer-arith -Wredundant-decls -Wshadow -Wsign-promo -Wwrite-strings -fPIC -g 
+configure:   LIBS:             -lewf -lstdc++ -lexpat -lz -ldl -ltermcap -lsqlite3 -lcrypto -lexpat 
+configure:   LDFLAGS:           -L/usr/local/lib
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating doc/Makefile
+config.status: creating doc/latex_manuals/Makefile
+config.status: creating src/Makefile
+config.status: creating src/tests/Makefile
+config.status: creating man/Makefile
+config.status: creating specfiles/Makefile
+config.status: creating specfiles/bulk_extractor.spec.m4
+config.status: creating tests/Makefile
+config.status: creating config.h
+config.status: executing depfiles commands
+make  all-recursive
+make[1]: Entering directory '/opt/bulk_extractor'
+Making all in doc
+make[2]: Entering directory '/opt/bulk_extractor/doc'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/opt/bulk_extractor/doc'
+Making all in doc/latex_manuals
+make[2]: Entering directory '/opt/bulk_extractor/doc/latex_manuals'
+echo type \"make doc\" to create documentation
+type "make doc" to create documentation
+make[2]: Leaving directory '/opt/bulk_extractor/doc/latex_manuals'
+Making all in man
+make[2]: Entering directory '/opt/bulk_extractor/man'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/opt/bulk_extractor/man'
+Making all in src
+make[2]: Entering directory '/opt/bulk_extractor/src'
+depbase=`echo be20_api/abstract_image_reader.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -std=gnu++17  -DHAVE_CONFIG_H -I. -I..  -pthread -std=c++11  -I../src/be20_api -I../src/be20_api/utfcpp/source -DUTC_OFFSET=+0000 -I/usr/local/include   -MD -O2 -O3 -Wall -Wcast-align -Wdisabled-optimization -Weffc++ -Wfloat-equal -Wmissing-noreturn -Wmultichar -Woverloaded-virtual -Wpointer-arith -Wredundant-decls -Wshadow -Wsign-promo -Wwrite-strings -fPIC -g  -MT be20_api/abstract_image_reader.o -MD -MP -MF $depbase.Tpo -c -o be20_api/abstract_image_reader.o be20_api/abstract_image_reader.cpp &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo be20_api/atomic_unicode_histogram.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -std=gnu++17  -DHAVE_CONFIG_H -I. -I..  -pthread -std=c++11  -I../src/be20_api -I../src/be20_api/utfcpp/source -DUTC_OFFSET=+0000 -I/usr/local/include   -MD -O2 -O3 -Wall -Wcast-align -Wdisabled-optimization -Weffc++ -Wfloat-equal -Wmissing-noreturn -Wmultichar -Woverloaded-virtual -Wpointer-arith -Wredundant-decls -Wshadow -Wsign-promo -Wwrite-strings -fPIC -g  -MT be20_api/atomic_unicode_histogram.o -MD -MP -MF $depbase.Tpo -c -o be20_api/atomic_unicode_histogram.o be20_api/atomic_unicode_histogram.cpp &&\
+mv -f $depbase.Tpo $depbase.Po
+make[2]: Leaving directory '/opt/bulk_extractor/src'
+make[1]: Leaving directory '/opt/bulk_extractor'
+Making install in doc
+make[1]: Entering directory '/opt/bulk_extractor/doc'
+make[2]: Entering directory '/opt/bulk_extractor/doc'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/opt/bulk_extractor/doc'
+make[1]: Leaving directory '/opt/bulk_extractor/doc'
+Making install in doc/latex_manuals
+make[1]: Entering directory '/opt/bulk_extractor/doc/latex_manuals'
+make[2]: Entering directory '/opt/bulk_extractor/doc/latex_manuals'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/opt/bulk_extractor/doc/latex_manuals'
+make[1]: Leaving directory '/opt/bulk_extractor/doc/latex_manuals'
+Making install in man
+make[1]: Entering directory '/opt/bulk_extractor/man'
+make[2]: Entering directory '/opt/bulk_extractor/man'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/local/share/man/man1'
+ /usr/bin/install -c -m 644 bulk_extractor.1 '/usr/local/share/man/man1'
+make[2]: Leaving directory '/opt/bulk_extractor/man'
+make[1]: Leaving directory '/opt/bulk_extractor/man'
+Making install in src
+make[1]: Entering directory '/opt/bulk_extractor/src'
+depbase=`echo be20_api/abstract_image_reader.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -std=gnu++17  -DHAVE_CONFIG_H -I. -I..  -pthread -std=c++11  -I../src/be20_api -I../src/be20_api/utfcpp/source -DUTC_OFFSET=+0000 -I/usr/local/include   -MD -O2 -O3 -Wall -Wcast-align -Wdisabled-optimization -Weffc++ -Wfloat-equal -Wmissing-noreturn -Wmultichar -Woverloaded-virtual -Wpointer-arith -Wredundant-decls -Wshadow -Wsign-promo -Wwrite-strings -fPIC -g  -MT be20_api/abstract_image_reader.o -MD -MP -MF $depbase.Tpo -c -o be20_api/abstract_image_reader.o be20_api/abstract_image_reader.cpp &&\
+mv -f $depbase.Tpo $depbase.Po
+make[1]: Leaving directory '/opt/bulk_extractor/src'
+Requirement already satisfied: tqdm in /usr/local/lib/python3.8/dist-packages (from -r requirements.txt (line 1)) (4.67.1)
+Requirement already satisfied: termcolor in /usr/local/lib/python3.8/dist-packages (from -r requirements.txt (line 2)) (2.4.0)

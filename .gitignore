@@ -1,0 +1,10 @@
+# Ignore generated output directories
+output/Strings/
+output/Volatility3/
+output/BEoutputDir/
+
+# Ignore log files
+output/Logging.log
+
+# Ignore virtual environments
+venv/
